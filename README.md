@@ -10,6 +10,37 @@ I'm always curious to learn, experiment, and turn ideas into practical solutions
 
 ---
 
+### 🚀 Featured Projects
+
+**1. 🛍️ Zepto – Retail Exploratory Data Analysis**
+- Performed EDA on 340,985 retail records using Python, Pandas, NumPy, Matplotlib, and Seaborn.
+- Analyzed sales, customer trends, product performance, and store-level data.
+- Applied statistical hypothesis testing, Linear Regression, and predictive analysis.
+- [View Project](https://github.com/adwait222001/Zepto_Exploratary_Data_Analysis_Zepto_Exploratory_Data-Analysis)
+
+**2. 🚚 Delhivery – Logistics Data Analytics**
+- Analyzed logistics data to understand delivery operations and transportation performance.
+- Performed data preprocessing, feature engineering, outlier detection, and trip-level aggregation.
+- Applied statistical hypothesis testing to evaluate delivery metrics.
+- **Technologies:** Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Scikit-learn.
+- [View Project](https://github.com/adwait222001/Delhivery-Logistics-Data-Analytics)
+
+**3. 📈 Market Sutra – Stock Market Simulator**
+- Developed a stock market simulation platform using Flutter and Flask.
+- Integrated stock market information, financial metrics, and historical price graphs.
+- Implemented virtual trading and identity verification features.
+- **Technologies:** Flutter, Python, Flask, CVZone, OCR, YFinance.
+- [View Project](https://github.com/adwait222001/Market-Sutra)
+
+**4. ☕ Coffee Chain – Business Analysis**
+- Analyzed coffee chain sales, profitability, operational expenses, and financial performance.
+- Performed product-wise, state-wise, market-wise, and regional business analysis.
+- Used advanced SQL concepts, including CTEs, window functions, subqueries, and aggregate functions.
+- **Technologies:** SQL, Google BigQuery.
+- [View Project](https://github.com/adwait222001/coffee-chain-business-analysis)
+
+---
+
 ### 🌱 Currently Learning
 
 - Data Analytics
