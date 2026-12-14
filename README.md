@@ -93,6 +93,8 @@ I'm always curious to learn, experiment, and turn ideas into practical solutions
 
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/adwaitdatir)
 
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:datiradwait@gmail.com)
+
 ---
 
 ⭐ Thanks for visiting my profile! ⭐
