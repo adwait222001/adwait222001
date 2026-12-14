@@ -98,3 +98,5 @@ I'm always curious to learn, experiment, and turn ideas into practical solutions
 ---
 
 ⭐ Thanks for visiting my profile! ⭐
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,100:7928CA&height=120&section=footer)
