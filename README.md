@@ -76,12 +76,12 @@ Hi, I'm Adwait Datir! 👋 I'm a tech enthusiast based in India, passionate abou
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adwait222001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adwait222001&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=adwait222001&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adwait222001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=adwait222001&theme=tokyonight&hide_border=true&stroke=00FFEF&ring=00FFEF&fire=39ff14&currStreakLabel=00FFEF" />
+  <img src="https://streak-stats.demolab.com?user=adwait222001&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
