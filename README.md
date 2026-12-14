@@ -5,9 +5,8 @@
 
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FFD200&height=180&section=header&text=Adwait%20Datir&fontSize=45&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD200,100:FF0000&height=180&section=header&text=Adwait%20Datir&fontSize=45&fontColor=ffffff&animation=fadeIn" />
 </p>
-
 <!-- Visitor Counter -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=adwait222001&style=for-the-badge&color=00ffef&label=PROFILE+VIEWS" />
