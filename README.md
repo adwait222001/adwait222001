@@ -1,6 +1,6 @@
  <!-- Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=4000&pause=500&color=00FFEF&center=true&vCenter=true&width=900&lines=Data+Analytics+%7C+Python+%7C+SQL;Exploring+Machine+Learning+and+LLM+Agents;Turning+Data+Into+Meaningful+Insights" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=4000&pause=500&color=00FFEF&center=true&vCenter=true&width=900&lines=Data+Analytics+%7C+Python+%7C+SQL;Exploring+Machine+Learning+and+LLM+Agents;Turning+Data+Into+Meaningful+Insights+using+app_development" />
 </p>
 
 <!-- Banner -->
