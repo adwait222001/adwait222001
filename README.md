@@ -1,48 +1,67 @@
-# Hey there 👋, I'm Adwait
+# Hey there 👋, I'm Adwait Datir
 
-- Making a computer understand is easier than making a Human understand.
+> "Making a computer understand is easier than making a human understand."
 
----
+### 💡 About Me
 
-### ⚡ Technologies
+Hi, I'm Adwait Datir! 👋 I'm a tech enthusiast based in India, passionate about technology, data analytics, Python development, and artificial intelligence. I enjoy exploring new technologies, solving problems, and building efficient applications and intelligent systems.
 
-**Languages:**
-![Python](https://shields.io)
-![Java](https://shields.io)
-![C](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![TypeScript](https://shields.io)
-![MySQL](https://shields.io)
-
-**Libraries & Frameworks:**
-![React](https://shields.io)
-![Material Design](https://shields.io)
-![NumPy](https://shields.io)
-![Pandas](https://shields.io)
-![Redux](https://shields.io)
-![Storybook](https://shields.io)
-![Figma](https://shields.io)
-
-**DevOps & Cloud Tools:**
-![GitHub Pages](https://shields.io)
-![AWS](https://shields.io)
-![Google Cloud](https://shields.io)
-![Docker](https://shields.io)
-![Git](https://shields.io)
-![Postman](https://shields.io)
+I'm always curious to learn, experiment, and turn ideas into practical solutions.
 
 ---
 
-### 📈 Stats
+### 🌱 Currently Learning
 
-![Adwait's GitHub Stats](https://vercel.app)
-![Top Langs](https://vercel.app)
+- Data Analytics
+- Machine Learning
+- LLM Agents
 
 ---
 
-### Let's Connect 🤝
+### ⚡ Technologies & Tools
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Portfolio](https://shields.io)](https://your-website.com)
+**Programming Languages:**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+**Data Analytics & Machine Learning:**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+**App Development:**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+**Tools & Platforms:**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+---
+
+### 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashpak007&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashpak007&layout=compact&theme=tokyonight)
+
+---
+
+### 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adwait-datir/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adwait222001)
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/adwaitdatir)
+
+---
+
+⭐ Thanks for visiting my profile! ⭐
