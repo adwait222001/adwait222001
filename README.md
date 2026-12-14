@@ -8,9 +8,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD200,100:FF0000&height=180&section=header&text=Adwait%20Datir&fontSize=45&fontColor=ffffff&animation=fadeIn" />
 </p>
 <!-- Visitor Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adwait222001&style=for-the-badge&color=00ffef&label=PROFILE+VIEWS" />
-</p>
+
 
 <p align="center">
   <b>Data Analytics | Python Developer | AI & ML Enthusiast</b>
