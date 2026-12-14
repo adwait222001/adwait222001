@@ -4,7 +4,7 @@
 
 ### 💡 About Me
 
-Hi, I'm Adwait Datir! 👋 I'm a tech enthusiast based in India, passionate about technology, data analytics, Python development, and artificial intelligence. I enjoy exploring new technologies, solving problems, and building efficient applications and intelligent systems.
+Hi, I'm Adwait Datir! 👋 I'm a tech enthusiast based in India, passionate about technology, data analytics, Python development, and artificial intelligence along with App-development. I enjoy exploring new technologies, solving problems, and building efficient applications and intelligent systems.
 
 I'm always curious to learn, experiment, and turn ideas into practical solutions.
 
