@@ -131,5 +131,5 @@ Hi, I'm Adwait Datir! 👋 I'm a tech enthusiast based in India, passionate abou
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff7f,100:39ff14&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:8000FF&height=180&section=header&text=Adwait%20Datir&fontSize=45&fontColor=ffffff&animation=fadeIn" />
 </p>
