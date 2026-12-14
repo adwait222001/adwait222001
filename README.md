@@ -99,4 +99,4 @@ I'm always curious to learn, experiment, and turn ideas into practical solutions
 
 ⭐ Thanks for visiting my profile! ⭐
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=00FF00&height=180&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=venom&color=0%3A000000%2C100%3A00FF00&height=180&section=footer)
