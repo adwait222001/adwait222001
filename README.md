@@ -1,102 +1,128 @@
 # Hey there 👋, I'm Adwait Datir
 
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=3000&pause=500&color=00FF7F&center=true&vCenter=true&width=900&lines=Data+Analytics+%7C+Python+%7C+SQL;Exploring+Machine+Learning+and+LLM+Agents;Turning+Data+Into+Meaningful+Insights](https://readme-typing-svg.herokuapp.com?font=Orbitron\&size=22\&duration=3000\&pause=500\&color=00FF7F\&center=true\&vCenter=true\&width=900\&lines=Data+Analytics+%7C+Python+%7C+SQL;Exploring+Machine+Learning+and+LLM+Agents;Turning+Data+Into+Meaningful+Insights)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=adwait222001&style=for-the-badge&color=00FF7F&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=adwait222001\&style=for-the-badge\&color=00FF7F\&label=PROFILE+VIEWS)" />
+\</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 🔭 Interested in **Data Analytics, Python Development, and Artificial Intelligence**.
+- 🌱 Currently learning **Machine Learning and LLM Agents**.
+- 💡 Enjoy exploring new technologies and solving real-world problems.
+- 🎯 Interested in building efficient applications and intelligent systems.
+- 📍 Based in India.
+
 > "Making a computer understand is easier than making a human understand."
 
-### 💡 About Me
+---
 
-Hi, I'm Adwait Datir! 👋 I'm a tech enthusiast based in India, passionate about technology, data analytics, Python development, and artificial intelligence along with App-development. I enjoy exploring new technologies, solving problems, and building efficient applications and intelligent systems.
+## 🛠️ Tech Stack
 
-I'm always curious to learn, experiment, and turn ideas into practical solutions.
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,mysql,kotlin,flutter,flask,git,github,jupyter&theme=dark](https://skillicons.dev/icons?i=python,mysql,kotlin,flutter,flask,git,github,jupyter\&theme=dark)" />
+\</p>
+
+**Technologies and Tools:**
+
+- **Languages:** Python, SQL, Kotlin
+- **Data Analytics:** Pandas, NumPy, SciPy, Excel
+- **Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Development:** Flask, Flutter
+- **Database:** MySQL, Google BigQuery
+- **Tools:** Git, GitHub, Jupyter Notebook
+- **Currently Exploring:** LLMs and AI Agents
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-**1. 🛍️ Zepto – Retail Exploratory Data Analysis**
-- Performed EDA on 340,985 retail records using Python, Pandas, NumPy, Matplotlib, and Seaborn.
-- Analyzed sales, customer trends, product performance, and store-level data.
-- Applied statistical hypothesis testing, Linear Regression, and predictive analysis.
-- [View Project](https://github.com/adwait222001/Zepto_Exploratary_Data_Analysis_Zepto_Exploratory_Data-Analysis)
+### 1. Zepto – Retail Exploratory Data Analysis
 
-**2. 🚚 Delhivery – Logistics Data Analytics**
-- Analyzed logistics data to understand delivery operations and transportation performance.
-- Performed data preprocessing, feature engineering, outlier detection, and trip-level aggregation.
-- Applied statistical hypothesis testing to evaluate delivery metrics.
+- Analyzed **340,985 retail records** using Python.
+- Explored sales, customer trends, product performance, and store-level data.
+- Performed statistical hypothesis testing, Linear Regression, and predictive analysis.
+- **Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn.
+
+[🔗 View Project](https://github.com/adwait222001/Zepto_Exploratary_Data_Analysis_Zepto_Exploratory_Data-Analysis)
+
+### 2. Delhivery – Logistics Data Analytics
+
+- Analyzed logistics data and delivery operations.
+- Performed data preprocessing, feature engineering, and outlier detection.
+- Conducted trip-level aggregation and statistical hypothesis testing.
 - **Technologies:** Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Scikit-learn.
-- [View Project](https://github.com/adwait222001/Delhivery-Logistics-Data-Analytics)
 
-**3. 📈 Market Sutra – Stock Market Simulator**
-- Developed a stock market simulation platform using Flutter and Flask.
-- Integrated stock market information, financial metrics, and historical price graphs.
+[🔗 View Project](https://github.com/adwait222001/Delhivery-Logistics-Data-Analytics)
+
+### 3. Market Sutra – Stock Market Simulator
+
+- Developed a stock market simulator using Flutter and Flask.
+- Integrated market information, financial metrics, and historical price graphs.
 - Implemented virtual trading and identity verification features.
 - **Technologies:** Flutter, Python, Flask, CVZone, OCR, YFinance.
-- [View Project](https://github.com/adwait222001/Market-Sutra)
 
-**4. ☕ Coffee Chain – Business Analysis**
-- Analyzed coffee chain sales, profitability, operational expenses, and financial performance.
-- Performed product-wise, state-wise, market-wise, and regional business analysis.
-- Used advanced SQL concepts, including CTEs, window functions, subqueries, and aggregate functions.
+[🔗 View Project](https://github.com/adwait222001/Market-Sutra)
+
+### 4. Coffee Chain – Business Analysis
+
+- Analyzed coffee sales, profitability, operational expenses, and financial performance.
+- Explored product, state, market, and regional performance.
+- Used advanced SQL queries, including CTEs, window functions, subqueries, and aggregations.
 - **Technologies:** SQL, Google BigQuery.
-- [View Project](https://github.com/adwait222001/coffee-chain-business-analysis)
+
+[🔗 View Project](https://github.com/adwait222001/coffee-chain-business-analysis)
 
 ---
 
-### 🌱 Currently Learning
+## 📊 GitHub Statistics
 
-- Data Analytics
-- Machine Learning
-- LLM Agents
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=adwait222001&show_icons=true&theme=chartreuse-dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=adwait222001\&show_icons=true\&theme=chartreuse-dark\&hide_border=true)" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=adwait222001&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=adwait222001\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&langs_count=8)" height="165" />
+\</p>
 
----
-
-### ⚡ Technologies & Tools
-
-**Programming Languages:**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
-**Data Analytics & Machine Learning:**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-**App Development:**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-**Tools & Platforms:**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=adwait222001&theme=chartreuse-dark&hide_border=true](https://streak-stats.demolab.com?user=adwait222001\&theme=chartreuse-dark\&hide_border=true)" />
+\</p>
 
 ---
 
-### 📈 GitHub Statistics
+## 🐍 Contribution Snake
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adwait222001&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adwait222001&layout=compact&theme=radical)
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/adwait222001/adwait222001/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/adwait222001/adwait222001/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" /> \</p>
 
 ---
 
-### 🤝 Let's Connect
+## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adwait-datir/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adwait222001)
-
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/adwaitdatir)
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:datiradwait@gmail.com)
+\<p align="center">
+&#x20; \<a href="[https://github.com/adwait222001](https://github.com/adwait222001)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF7F](https://img.shields.io/badge/GitHub-000000?style=for-the-badge\&logo=github\&logoColor=00FF7F)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/adwait-datir/](https://www.linkedin.com/in/adwait-datir/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.kaggle.com/adwaitdatir](https://www.kaggle.com/adwaitdatir)">
+&#x20;   \<img src="[https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:datiradwait\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-⭐ Thanks for visiting my profile! ⭐
+\<p align="center">
+&#x20; \<i>Thanks for visiting my profile! Have a great day! 🚀\</i>
+\</p>
 
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0%3A000000%2C100%3A00FF00&height=180&section=footer)
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00FF7F,100:008000&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00FF7F,100:008000\&height=120\&section=footer)" />
+\</p>
